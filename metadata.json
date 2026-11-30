@@ -1,0 +1,6 @@
+{
+  "name": "PeakSignal — Grid & Smart Meter Intelligence",
+  "description": "Calibrated residential electricity demand forecasting, peak-load threshold diagnostics, and interactive scenario simulation built on the London Smart Meter Trial dataset.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
